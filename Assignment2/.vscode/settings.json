@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "atomic": "cpp",
+        "text_encoding": "cpp"
+    }
+}
